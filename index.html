@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devananda A M — AI &amp; Data Science Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Devananda A M, B.Tech AI & Data Science student specializing in Python, Machine Learning, Generative AI, RAG applications, LLM APIs, and FastAPI backends."
+  />
+  <meta property="og:title" content="Devananda A M — AI & Data Science Portfolio" />
+  <meta
+    property="og:description"
+    content="Building RAG-based applications, LLM-powered tools, and FastAPI backend services. Based in Thrissur, Kerala."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Devananda A M home">
+        <span class="brand-mark" aria-hidden="true">DA</span>
+        <span class="brand-name">Devananda A M</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Switch to dark mode"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Thrissur, Kerala &nbsp;&middot;&nbsp; B.Tech AI &amp; Data Science
+          </p>
+
+          <h1 class="hero-title">
+            Building <em>grounded</em> AI systems &amp; RAG backends.
+          </h1>
+
+          <p class="hero-lead">
+            I’m <strong>Devananda A M</strong>, an Artificial Intelligence and Data Science
+            student working with Python, Machine Learning, Generative AI, LLM APIs, and
+            FastAPI to turn documents and ideas into practical intelligent applications.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <a href="mailto:devanandaam8@gmail.com" class="btn btn-ghost" data-copy-email>
+              devanandaam8@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Technical snapshot">
+          <div class="hero-card-header">
+            <span class="mono-label">profile.spec</span>
+            <span class="pill-soft">Open to Internships</span>
+          </div>
+
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt>Focus</dt>
+              <dd>Generative AI &amp; RAG Systems</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Core Stack</dt>
+              <dd>Python &middot; FastAPI &middot; LangChain</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Models &amp; APIs</dt>
+              <dd>Google Gemini API &middot; Gemini Vision</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Vector Search</dt>
+              <dd>ChromaDB &middot; FAISS &middot; Embeddings</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Education</dt>
+              <dd>Holy Grace Academy (2023–Present)</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Languages</dt>
+              <dd>English &middot; Malayalam</dd>
+            </div>
+          </dl>
+
+          <div class="hero-card-footer">
+            <div class="mini-stat">
+              <span class="mini-stat-num">03</span>
+              <span class="mini-stat-label">RAG / AI Projects</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-stat-num">02</span>
+              <span class="mini-stat-label">Internships</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-stat-num">05</span>
+              <span class="mini-stat-label">Certifications</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">01 / About</span>
+          <h2 class="section-title">Practical AI engineering rooted in analytical thinking.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="lead-copy">
+              I am currently pursuing a <strong>B.Tech in Artificial Intelligence and Data Science</strong>
+              at Holy Grace Academy of Engineering, Thrissur, under APJ Abdul Kalam Technological University.
+            </p>
+            <p>
+              My work centers on building Retrieval-Augmented Generation (RAG) pipelines,
+              integrating Large Language Model APIs, extracting structured information from
+              documents and images, and shipping clean backend services with FastAPI.
+            </p>
+            <p>
+              Across internships and academic projects, I focus on writing clear Python code,
+              grounding AI outputs in verifiable context, and collaborating smoothly through
+              Git and GitHub workflows.
+            </p>
+          </div>
+
+          <div class="focus-cards reveal">
+            <article class="focus-card">
+              <span class="mono-label">01</span>
+              <h3>RAG &amp; Semantic Search</h3>
+              <p>Document chunking, embeddings, ChromaDB and FAISS vector stores for grounded, context-aware answers.</p>
+            </article>
+            <article class="focus-card">
+              <span class="mono-label">02</span>
+              <h3>Multimodal LLM Integration</h3>
+              <p>Combining Google Gemini API, Gemini Vision, and PyMuPDF to process PDFs, medical reports, and images.</p>
+            </article>
+            <article class="focus-card">
+              <span class="mono-label">03</span>
+              <h3>FastAPI Backend Services</h3>
+              <p>Designing REST APIs for intelligent query answering, conversational memory, voice interaction, and auth-ready flows.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">02 / Selected Work</span>
+          <h2 class="section-title">Featured AI &amp; RAG projects.</h2>
+          <p class="section-subtitle">
+            Each project highlights end-to-end document processing, retrieval pipelines, and API integration.
+            Click any card to inspect the architecture flow and full details.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- CareMate AI -->
+          <article class="project-card project-featured reveal" data-project="caremate" tabindex="0" role="button" aria-label="View details for CareMate AI">
+            <div class="project-meta">
+              <span class="mono-label">PROJECT 01 &middot; AI/ML DEVELOPER</span>
+              <span class="project-category">Healthcare GenAI</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">CareMate AI</h3>
+              <p class="project-tagline">AI-Powered Personal Healthcare Companion</p>
+              <p class="project-summary">
+                Core AI intelligence layer using Google Gemini API and a ChromaDB-based RAG pipeline
+                grounded in medical reference documents, with PDF/image lab report extraction via
+                PyMuPDF and Gemini Vision.
+              </p>
+
+              <!-- Compact pipeline diagram -->
+              <div class="pipeline-strip" aria-label="CareMate AI pipeline">
+                <span>PDF / Image Reports</span>
+                <i aria-hidden="true">&rarr;</i>
+                <span>PyMuPDF &amp; Vision</span>
+                <i aria-hidden="true">&rarr;</i>
+                <span>ChromaDB RAG</span>
+                <i aria-hidden="true">&rarr;</i>
+                <span>Guidance &amp; Voice</span>
+              </div>
+
+              <ul class="tag-list">
+                <li>Python</li>
+                <li>Google Gemini API</li>
+                <li>Gemini Vision</li>
+                <li>ChromaDB</li>
+                <li>RAG</li>
+                <li>PyMuPDF</li>
+                <li>gTTS</li>
+              </ul>
+            </div>
+
+            <div class="project-footer">
+              <span class="text-link">
+                Inspect architecture &amp; highlights
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
+            </div>
+          </article>
+
+          <!-- Augmented LLM-Based AI Study Assistant -->
+          <article class="project-card reveal" data-project="study" tabindex="0" role="button" aria-label="View details for Augmented LLM-Based AI Study Assistant">
+            <div class="project-meta">
+              <span class="mono-label">PROJECT 02</span>
+              <span class="project-category">EdTech &amp; LLM</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Augmented LLM-Based AI Study Assistant</h3>
+              <p class="project-tagline">Context-Aware Learning &amp; Exam Prep Chatbot</p>
+              <p class="project-summary">
+                AI study assistant that answers student queries from uploaded college notes using
+                LangChain and FAISS, augmented with web search, conversational memory, note
+                summarization, and exam-oriented answers.
+              </p>
+
+              <div class="pipeline-strip" aria-label="Study Assistant pipeline">
+                <span>College Notes</span>
+                <i aria-hidden="true">&rarr;</i>
+                <span>FAISS Index</span>
+                <i aria-hidden="true">&rarr;</i>
+                <span>LangChain + Web</span>
+                <i aria-hidden="true">&rarr;</i>
+                <span>Study Answers</span>
+              </div>
+
+              <ul class="tag-list">
+                <li>Python</li>
+                <li>LLM</li>
+                <li>RAG</li>
+                <li>LangChain</li>
+                <li>FAISS</li>
+                <li>FastAPI</li>
+              </ul>
+            </div>
+
+            <div class="project-footer">
+              <span class="text-link">
+                Inspect architecture &amp; highlights
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
+            </div>
+          </article>
+
+          <!-- AI Support System -->
+          <article class="project-card reveal" data-project="support" tabindex="0" role="button" aria-label="View details for AI Support System">
+            <div class="project-meta">
+              <span class="mono-label">PROJECT 03</span>
+              <span class="project-category">Support Automation</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">AI Support System</h3>
+              <p class="project-tagline">RAG-Based Intelligent Chat Support</p>
+              <p class="project-summary">
+                AI-powered support chatbot converting documents into structured chunks for semantic
+                search with embeddings and vector storage, served via FastAPI APIs with voice input
+                and login-based personalization.
+              </p>
+
+              <div class="pipeline-strip" aria-label="AI Support System pipeline">
+                <span>Raw Docs</span>
+                <i aria-hidden="true">&rarr;</i>
+                <span>Chunker</span>
+                <i aria-hidden="true">&rarr;</i>
+                <span>Embeddings</span>
+                <i aria-hidden="true">&rarr;</i>
+                <span>FastAPI + Voice</span>
+              </div>
+
+              <ul class="tag-list">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>RAG</li>
+                <li>Embeddings</li>
+                <li>Vector Database</li>
+              </ul>
+            </div>
+
+            <div class="project-footer">
+              <span class="text-link">
+                Inspect architecture &amp; highlights
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">03 / Capabilities</span>
+          <h2 class="section-title">Technical toolkit &amp; core strengths.</h2>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter technical skills">
+          <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-pill" data-filter="llm" role="tab" aria-selected="false">LLM &amp; GenAI</button>
+          <button type="button" class="filter-pill" data-filter="frameworks" role="tab" aria-selected="false">Frameworks &amp; APIs</button>
+          <button type="button" class="filter-pill" data-filter="data" role="tab" aria-selected="false">Data &amp; Vector DBs</button>
+          <button type="button" class="filter-pill" data-filter="languages" role="tab" aria-selected="false">Languages &amp; Tools</button>
+          <button type="button" class="filter-pill" data-filter="soft" role="tab" aria-selected="false">Professional</button>
+        </div>
+
+        <div class="skills-grid reveal" id="skills-grid">
+          <div class="skill-group" data-category="llm">
+            <h3 class="skill-group-title">LLM &amp; Generative AI</h3>
+            <ul class="skill-chips">
+              <li>Large Language Models (LLMs)</li>
+              <li>Retrieval-Augmented Generation (RAG)</li>
+              <li>Prompt-Based Applications</li>
+              <li>Semantic Search</li>
+              <li>Embeddings</li>
+              <li>Conversational AI</li>
+              <li>Document Summarization</li>
+            </ul>
+          </div>
+
+          <div class="skill-group" data-category="frameworks">
+            <h3 class="skill-group-title">Frameworks &amp; APIs</h3>
+            <ul class="skill-chips">
+              <li>LangChain</li>
+              <li>FastAPI</li>
+              <li>Google Gemini API</li>
+              <li>Gemini Vision</li>
+              <li>REST API Development</li>
+            </ul>
+          </div>
+
+          <div class="skill-group" data-category="data">
+            <h3 class="skill-group-title">Databases &amp; Vector Search</h3>
+            <ul class="skill-chips">
+              <li>MongoDB</li>
+              <li>ChromaDB</li>
+              <li>FAISS</li>
+              <li>Vector Databases</li>
+            </ul>
+          </div>
+
+          <div class="skill-group" data-category="data">
+            <h3 class="skill-group-title">Data Science &amp; Analytics</h3>
+            <ul class="skill-chips">
+              <li>Data Analysis</li>
+              <li>Machine Learning</li>
+              <li>Artificial Intelligence</li>
+              <li>Big Data Concepts</li>
+              <li>Analytical Thinking</li>
+            </ul>
+          </div>
+
+          <div class="skill-group" data-category="languages">
+            <h3 class="skill-group-title">Programming Languages</h3>
+            <ul class="skill-chips">
+              <li>Python</li>
+              <li>C</li>
+              <li>R</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+
+          <div class="skill-group" data-category="languages">
+            <h3 class="skill-group-title">Libraries &amp; Dev Tools</h3>
+            <ul class="skill-chips">
+              <li>PyMuPDF</li>
+              <li>gTTS</li>
+              <li>Jupyter Notebook</li>
+              <li>VS Code</li>
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
+          </div>
+
+          <div class="skill-group skill-group-wide" data-category="soft">
+            <h3 class="skill-group-title">Professional Skills</h3>
+            <ul class="skill-chips">
+              <li>Problem Solving</li>
+              <li>Communication</li>
+              <li>Teamwork</li>
+              <li>Collaboration</li>
+              <li>Adaptability</li>
+              <li>Continuous Learning</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">04 / Journey</span>
+          <h2 class="section-title">Internships &amp; academic background.</h2>
+        </div>
+
+        <div class="split-timeline">
+          <!-- Experience -->
+          <div class="timeline-col reveal">
+            <h3 class="col-heading">Internship Experience</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-meta">
+                  <span class="mono-label">Data Science</span>
+                </div>
+                <h4 class="timeline-role">Data Science Intern</h4>
+                <p class="timeline-org">Wahy Lab Solutions</p>
+                <ul class="timeline-bullets">
+                  <li>Developed practical knowledge and strengthened technical skills in Data Science.</li>
+                  <li>Improved problem-solving and analytical thinking abilities through assigned tasks.</li>
+                  <li>Enhanced teamwork, communication, and collaboration skills.</li>
+                </ul>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-meta">
+                  <span class="mono-label">Python &middot; 1 Month</span>
+                </div>
+                <h4 class="timeline-role">Python Intern</h4>
+                <p class="timeline-org">Scipy Technologies</p>
+                <ul class="timeline-bullets">
+                  <li>Worked on Python programming concepts and practical coding assignments.</li>
+                  <li>Performed data handling, scripting, and debugging activities to strengthen programming fundamentals.</li>
+                  <li>Improved logical thinking and problem-solving through hands-on development tasks.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <!-- Education -->
+          <div class="timeline-col reveal">
+            <h3 class="col-heading">Education</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-meta">
+                  <span class="mono-label">Aug 2023 – Present</span>
+                </div>
+                <h4 class="timeline-role">B.Tech in Artificial Intelligence &amp; Data Science</h4>
+                <p class="timeline-org">Holy Grace Academy of Engineering, Thrissur</p>
+                <p class="timeline-note">APJ Abdul Kalam Technological University</p>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-meta">
+                  <span class="mono-label">Jun 2020 – Apr 2022</span>
+                  <span class="badge-inline">89%</span>
+                </div>
+                <h4 class="timeline-role">Higher Secondary Education</h4>
+                <p class="timeline-org">LFCGHSS Mammiyur</p>
+                <p class="timeline-note">Completed with 89% aggregate score.</p>
+              </article>
+            </div>
+
+            <div class="lang-box">
+              <span class="mono-label">Languages Spoken</span>
+              <div class="lang-pills">
+                <span>English</span>
+                <span>Malayalam</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">05 / Learning</span>
+          <h2 class="section-title">Certifications &amp; programs.</h2>
+        </div>
+
+        <div class="certs-grid reveal">
+          <article class="cert-card">
+            <div class="cert-badge" aria-hidden="true">NV</div>
+            <div>
+              <h3 class="cert-title">AI for All: From Basics to GenAI Practice</h3>
+              <p class="cert-issuer">NVIDIA</p>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-badge" aria-hidden="true">AWS</div>
+            <div>
+              <h3 class="cert-title">Building a Generative AI-Ready Organization</h3>
+              <p class="cert-issuer">AWS Training &amp; Certification</p>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-badge" aria-hidden="true">DFF</div>
+            <div>
+              <h3 class="cert-title">One Million Prompters Initiative</h3>
+              <p class="cert-issuer">Dubai Future Foundation</p>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-badge" aria-hidden="true">ANT</div>
+            <div>
+              <h3 class="cert-title">Claude 101: Introduction to Claude</h3>
+              <p class="cert-issuer">Anthropic</p>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-badge" aria-hidden="true">DLT</div>
+            <div>
+              <h3 class="cert-title">Technology Job Simulation Program</h3>
+              <p class="cert-issuer">Deloitte</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-intro reveal">
+            <span class="section-index">06 / Contact</span>
+            <h2 class="section-title">Let’s build something <em>useful</em> together.</h2>
+            <p class="section-subtitle">
+              Interested in AI/ML internships, Generative AI collaborations, or FastAPI backend
+              projects? Reach out directly by email or phone.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="mono-label">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:devanandaam8@gmail.com">devanandaam8@gmail.com</a>
+                  <button type="button" class="copy-btn" data-copy="devanandaam8@gmail.com" aria-label="Copy email address">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="mono-label">Phone</span>
+                <div class="contact-value-row">
+                  <a href="tel:+919562490110">+91 9562490110</a>
+                  <button type="button" class="copy-btn" data-copy="+91 9562490110" aria-label="Copy phone number">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="mono-label">Location</span>
+                <p>Thrissur, Kerala, India</p>
+              </div>
+
+              <div class="contact-item" id="social-links-container">
+                <span class="mono-label">Profiles</span>
+                <div class="social-row">
+                  <a href="https://www.linkedin.com/in/devananda-a-m-175ab1308" target="_blank" rel="noopener noreferrer" class="social-link" id="linkedin-link">LinkedIn Profile</a>
+                  <a href="https://github.com/devananda123134" target="_blank" rel="noopener noreferrer" class="social-link" id="github-link">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-row">
+              <label for="sender-email">Email Address</label>
+              <input type="email" id="sender-email" name="email" placeholder="jane@example.com" required />
+            </div>
+            <div class="form-row">
+              <label for="sender-subject">Subject</label>
+              <input type="text" id="sender-subject" name="subject" placeholder="Internship opportunity / Project collaboration" required />
+            </div>
+            <div class="form-row">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Hi Devananda, I saw your portfolio and wanted to connect..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Compose Email
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+            <p class="form-hint" id="form-hint" role="status" aria-live="polite">
+              Opens your default email client addressed to devanandaam8@gmail.com.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Devananda A M. Built with clean HTML, CSS &amp; JavaScript.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-content" id="modal-content">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
